@@ -2420,9 +2420,8 @@ textarea::-moz-placeholder {
 .nl_lists-01 ul li p {
     width: 78%;
     float: right;
-    color: #999;
     font-size: 14px;
-    color: #999;
+    color: #4f4f4f;
     margin: 15px 0;
     line-height: 22px;
     max-height: 88px;
@@ -6907,9 +6906,4 @@ iframe.goog-te-menu-frame + div,
 .VIpgJd-ZVi9od-xl07Ob-lTBxed :nth-child(3){
     display: none;
 } */
-
-
-
-
-
 

@@ -113,3 +113,23 @@
 .elementor-element .elementor-element-8956ab4 .elementor-section-boxed .elementor-section-height-default .elementor-section-height-default .elementor-section .elementor-top-section{
     background-color: #000000;
 }
+
+.mail1{
+    color: #00A8FF !important;
+    transition: all 0.2s ease;
+    font-weight: 600;
+}
+.mail1:hover{
+    color: #007bb7 !important;
+}
+.name-male:hover{
+    color: #3a86ff !important;
+    font-size: medium;
+    font-weight: 600;
+}
+.name-male{
+    font-size: medium;
+    font-weight: 600;
+    transition: all 0.2s ease;
+
+}
